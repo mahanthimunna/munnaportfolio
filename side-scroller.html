@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Side Scroller – Mahanthi Kannapalli</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="project-page" style="--project-bg: url('images/side-scroller.png');">
+<!-- LOADER (must be inside body) -->
+<div aria-hidden="true" id="loader">
+<div class="star-core"></div>
+<div class="star-wave wave-1"></div>
+<div class="star-wave wave-2"></div>
+<div class="star-particles">
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+</div>
+</div>
+<!-- NAVBAR -->
+<nav aria-label="Primary" class="navbar">
+<a class="logo" href="index.html">MAHANTHI KANNAPALLI</a>
+<!-- Mobile toggle (only shows on small screens) -->
+<button aria-expanded="false" aria-label="Open menu" class="nav-toggle" type="button">
+<span aria-hidden="true" class="nav-toggle-icon">
+<span></span><span></span><span></span>
+</span>
+</button>
+<ul class="nav-links">
+<li>
+<a href="index.html#about">
+<i class="bx bx-user"></i>
+<span>About</span>
+</a>
+</li>
+<li>
+<a href="index.html#projects">
+<i class="bx bx-briefcase-alt-2"></i>
+<span>Projects</span>
+</a>
+</li>
+<li>
+<a href="index.html#systems">
+<i class="bx bx-network-chart"></i>
+<span>Systems</span>
+</a>
+</li>
+<li>
+<a href="index.html#contact">
+<i class="bx bx-envelope"></i>
+<span>Contact</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Mobile overlay (click to close) -->
+<div class="nav-overlay" hidden=""></div>
+<div class="project-glass">
+<!-- HERO -->
+<header class="project-hero">
+<div class="project-hero-overlay">
+<h1>Side Scroller</h1>
+<p>3D Side Scroller Game – Unreal Engine</p>
+<div aria-label="Tags" class="project-hero-tags">
+<span>Unreal Engine</span>
+<span>3D</span>
+<span>Side Scroller</span>
+</div>
+</div>
+</header>
+<main class="project-content">
+<!-- VIDEO -->
+<section class="project-video-section">
+<h2 class="section-title">EXPRESSION</h2>
+<div class="expression-image-block">
+<img alt="Expression Image" loading="lazy" src="images/side-scroller.png"/>
+</div>
+<h2 class="section-title">GAMEPLAY VIDEO</h2>
+<!-- NOTE: Your current src is not a valid embed URL.
+             Replace with a real YouTube embed like:
+             https://www.youtube.com/embed/VIDEO_ID
+        -->
+<iframe allowfullscreen="" frameborder="0" loading="lazy" src="www.gyoutube.com/mmmunnnadfj.00" title="Side Scroller Gameplay"></iframe>
+</section>
+<!-- ACCORDION -->
+<section class="project-accordion-section">
+<h2 class="section-title">SYSTEMS &amp; RESPONSIBILITIES</h2>
+<div class="accordion">
+<!-- ITEM 1 -->
+<div class="accordion-item open">
+<button aria-expanded="true" class="accordion-header" type="button">
+<div class="accordion-left">
+<i aria-hidden="true" class="bx bx-transfer-alt"></i>
+<span class="accordion-title">DASH SYSTEM</span>
+</div>
+<span aria-hidden="true" class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                For the dash mechanic, I created this Blueprint in the
+                SideScroller character to allow the player to quickly
+                move forward with a burst of speed. When the dash key is
+                pressed, it checks if the dash is available, then adds
+                forward velocity based on the player’s facing direction.
+                I also used a line trace to detect collisions so the player
+                doesn’t pass through obstacles. A particle effect is spawned
+                during the dash for visual feedback, and a delay node controls
+                both the dash duration and cooldown. Once the delay finishes,
+                the dash becomes available again, making the movement smooth
+                and responsive.
+              </p>
+<img alt="Dash Blueprint" class="accordion-image" loading="lazy" src="images/Dash_00.png"/>
+</div>
+</div>
+<!-- ITEM 2 -->
+<div class="accordion-item open">
+<button aria-expanded="true" class="accordion-header" type="button">
+<div class="accordion-left">
+<i aria-hidden="true" class="bx bx-transfer-alt"></i>
+<span class="accordion-title">HIGH JUMP AND RECEIVE ATTACK LOGIC</span>
+</div>
+<span aria-hidden="true" class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                In this setup, I designed two separate functionalities
+                inside my character blueprint. The first section, High Jump,
+                handles the input action that lets the player perform a stronger
+                jump when the condition is met. When the input is pressed, it checks
+                if the player can perform a high jump and sets the “Can High Jump”
+                boolean accordingly, applying additional power for an enhanced jump height.
+                The second section, Receive Attack, focuses on the player’s reaction when
+                hit by an enemy. I created a custom event called Push Back that calculates
+                a directional force using the mesh’s forward and up vectors. These
+                vectors are multiplied and combined to form a launch direction, which
+                is then passed into the Launch Character node to push the player backward
+                realistically, simulating a hit impact. This adds both dynamic response
+                and feedback to the combat system.
+              </p>
+<img alt="High Jump and Receive Attack Blueprint" class="accordion-image" loading="lazy" src="images/HJumpandAttackL.png"/>
+</div>
+</div>
+<!-- ITEM 3 -->
+<div class="accordion-item">
+<button aria-expanded="false" class="accordion-header" type="button">
+<div class="accordion-left">
+<i aria-hidden="true" class="bx bx-headphone"></i>
+<span class="accordion-title">PAUSE GAME</span>
+</div>
+<span aria-hidden="true" class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                I implemented a simple Pause and Resume system
+                using Blueprints for testing directly inside the editor.
+                Pressing either P or Escape triggers a Flip-Flop node
+                that alternates between two states — pause and resume.
+                In the first state (A), it removes all active widgets
+                and creates the “WBP Pause Game” widget, adding it to
+                the viewport to display the pause menu.
+                In the second state (B), it again removes all widgets
+                and creates the “WBP HUD” widget, bringing the player
+                back to the gameplay interface.
+              </p>
+<img alt="Pause Game Blueprint" class="accordion-image" loading="lazy" src="images/PauseGame.png"/>
+</div>
+</div>
+<!-- ITEM 4 -->
+<div class="accordion-item">
+<button aria-expanded="false" class="accordion-header" type="button">
+<div class="accordion-left">
+<i aria-hidden="true" class="bx bx-headphone"></i>
+<span class="accordion-title">TAKE DAMAGE SYSTEM</span>
+</div>
+<span aria-hidden="true" class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                I created the Take Damage logic for my player.
+                Whenever the player receives any damage, the
+                Event AnyDamage node subtracts the incoming damage
+                value from the current health. If health becomes
+                less than or equal to zero, it triggers the death
+                sequence — playing a death sound, enabling simulate
+                physics on the mesh, and disabling the player’s
+                movement. After that, the blueprint creates and
+                adds the Game Over Widget to the viewport and
+                switches the input mode to Game and UI so the player
+                can interact with the widget. If the player’s health
+                goes above the maximum limit, it resets it back to
+                the defined MaxHealth value to keep the gameplay
+                balanced.
+              </p>
+<img alt="Take Damage Blueprint" class="accordion-image" loading="lazy" src="images/TakeDamageSystem.png"/>
+</div>
+</div>
+<!-- ITEM 5 -->
+<div class="accordion-item">
+<button aria-expanded="false" class="accordion-header" type="button">
+<div class="accordion-left">
+<i aria-hidden="true" class="bx bx-headphone"></i>
+<span class="accordion-title">FIRE SYSTEM</span>
+</div>
+<span aria-hidden="true" class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                This setup defines the projectile firing mechanism
+                for the character. When the Left Mouse Button is
+                pressed, it triggers the Spawn Actor node to create
+                a projectile from the character’s Arrow component
+                using its world transform. The projectile is given
+                an initial speed of 2000 and minimal gravity. Once
+                spawned, the system checks for collisions — if the
+                projectile hits an actor with the “Enemy” tag, the
+                Apply Damage node deals 20 points of base damage to
+                that actor. This logic ensures that firing only affects
+                enemies and connects projectile spawning, collision
+                detection, and damage application in one clean sequence.
+              </p>
+<img alt="Fire System Blueprint" class="accordion-image" loading="lazy" src="images/FireSystem.png"/>
+</div>
+</div>
+<!-- ITEM 6 -->
+<div class="accordion-item">
+<button aria-expanded="false" class="accordion-header" type="button">
+<div class="accordion-left">
+<i aria-hidden="true" class="bx bx-headphone"></i>
+<span class="accordion-title">TIMER SYSTEM</span>
+</div>
+<span aria-hidden="true" class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                I created a simple in-game timer using Blueprints.
+                The system starts with an Event Tick that runs every
+                frame but updates only once per second using a Delay
+                (1.0s) node. Each second, the “Seconds” variable
+                increments, and when it reaches 60, it resets back
+                to 0 while increasing the “Minutes” variable by 1.
+                When the minute count reaches the defined limit, the
+                game triggers a Game Over Widget, adds it to the
+                viewport, and pauses the game. This setup allows for
+                a clear minute-second timer logic that automatically
+                handles the game’s end condition after a specific duration.
+              </p>
+<img alt="Timer System Blueprint" class="accordion-image" loading="lazy" src="images/TimerSystem.png"/>
+</div>
+</div>
+<!-- ITEM 7 -->
+<div class="accordion-item">
+<button aria-expanded="false" class="accordion-header" type="button">
+<div class="accordion-left">
+<i aria-hidden="true" class="bx bx-headphone"></i>
+<span class="accordion-title">CHARACTER SETUP USING STYLIZED DEATH MODEL</span>
+</div>
+<span aria-hidden="true" class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                I imported a stylized character from Fab that shares
+                the same skeleton as the UE5 mannequin, allowing it to
+                directly use the default Animation Blueprint without
+                any retargeting. I assigned the ABP_Manny animation
+                class to my character and slightly adjusted the transform
+                and scale values to fit the Side Scroller setup. Due to
+                the character’s smaller height, it appears to float
+                slightly above the ground while walking, which visually
+                gives a cool hovering effect that fits well with its
+                overall style.
+              </p>
+<img alt="Character Setup Blueprint 1" class="accordion-image" loading="lazy" src="images/CharSetup_00.png"/>
+<img alt="Character Setup Blueprint 2" class="accordion-image" loading="lazy" src="images/CharSetup_01.png"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Back to main page -->
+<a aria-label="RETURN TO THE GAME VAULT" class="back-link backfx" href="index.html#projects">
+<span aria-hidden="true" class="backfx-arrow">←</span>
+<span class="backfx-text" data-text="RETURN TO THE GAME VAULT">RETURN TO THE GAME VAULT</span>
+<span aria-hidden="true" class="backfx-caret"></span>
+</a>
+</main>
+</div>
+<!-- SCRIPTS -->
+
+
+
+<script defer="True" src="app.js"></script></body>
+</html>

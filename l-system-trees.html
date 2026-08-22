@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>L-System Trees – Mahanthi Kannapalli</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="project-page" style="--project-bg: url('images/lsystem-bg.png');">
+<!-- LOADER -->
+<div id="loader">
+<div class="star-core"></div>
+<div class="star-wave wave-1"></div>
+<div class="star-wave wave-2"></div>
+<div class="star-particles">
+<span></span><span></span><span></span><span></span><span></span>
+</div>
+</div>
+<!-- NAVBAR -->
+<nav aria-label="Primary" class="navbar">
+<a class="logo" href="index.html">MAHANTHI KANNAPALLI</a>
+<!-- Mobile toggle (only shows on small screens) -->
+<button aria-expanded="false" aria-label="Open menu" class="nav-toggle" type="button">
+<span aria-hidden="true" class="nav-toggle-icon">
+<span></span><span></span><span></span>
+</span>
+</button>
+<ul class="nav-links">
+<li>
+<a href="index.html#about">
+<i class="bx bx-user"></i>
+<span>About</span>
+</a>
+</li>
+<li>
+<a href="index.html#projects">
+<i class="bx bx-briefcase-alt-2"></i>
+<span>Projects</span>
+</a>
+</li>
+<li>
+<a href="index.html#systems">
+<i class="bx bx-network-chart"></i>
+<span>Systems</span>
+</a>
+</li>
+<li>
+<a href="index.html#contact">
+<i class="bx bx-envelope"></i>
+<span>Contact</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Mobile overlay (click to close) -->
+<div class="nav-overlay" hidden=""></div>
+<div class="project-glass">
+<!-- HERO -->
+<header class="project-hero">
+<div class="project-hero-overlay">
+<h1>L-System Trees</h1>
+<p>Procedural Tree Generation – Grammar Expansion + 3D Transform Rules</p>
+<div class="project-hero-tags">
+<span>Procedural Modeling</span>
+<span>L-Systems</span>
+<span>3D Generation</span>
+</div>
+</div>
+</header>
+<main class="project-content">
+<!-- 🎥 GAMEPLAY VIDEO SECTION -->
+<section class="project-video-section">
+<h2 class="section-title">Developer Walk-through</h2>
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" src="https://www.youtube.com/embed/XJjOSvqqi0k" title="L-System Trees – Developer Walk-through"></iframe>
+</section>
+<!-- ACCORDION -->
+<section class="project-accordion-section">
+<h2 class="section-title">SYSTEMS &amp; RESPONSIBILITIES</h2>
+<div class="accordion">
+<!-- ITEM 1 -->
+<div class="accordion-item open">
+<button class="accordion-header">
+<div class="accordion-left">
+<i class="bx bx-leaf"></i>
+<span class="accordion-title">
+                        OVERVIEW
+                    </span>
+</div>
+<span class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                    This system generates 3D tree structures using L-system grammar expansion (formal rewrite rules).
+                    The expanded string is interpreted into branching instructions and transformed into a tree-like form.
+                </p>
+</div>
+</div>
+<!-- ITEM 2 -->
+<div class="accordion-item">
+<button class="accordion-header">
+<div class="accordion-left">
+<i class="bx bxs-brain"></i>
+<span class="accordion-title">
+                        CORE LOGIC
+                    </span>
+</div>
+<span class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                    Start with an axiom, apply rewrite rules over multiple iterations, then interpret symbols as actions
+                    (move forward, rotate, push/pop state) to form branching geometry. This supports controllable complexity.
+                </p>
+</div>
+</div>
+<!-- ITEM 3 -->
+<div class="accordion-item">
+<button class="accordion-header">
+<div class="accordion-left">
+<i class="bx bx-slider-alt"></i>
+<span class="accordion-title">
+                        PARAMETERS / VARIATIONS
+                    </span>
+</div>
+<span class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                    Iteration count, segment length, branch angle, randomness, thickness scaling, and rule sets.
+                    These knobs let you produce many silhouettes quickly for procedural scenes.
+                </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Back to main page (same placement/style as Private Room) -->
+<a aria-label="RETURN TO THE SYSTEM VAULT" class="back-link backfx" href="index.html#systems">
+<span aria-hidden="true" class="backfx-arrow">←</span>
+<span class="backfx-text" data-text="RETURN TO THE SYSTEM VAULT">RETURN TO THE SYSTEM VAULT</span>
+<span aria-hidden="true" class="backfx-caret"></span>
+</a>
+</main>
+</div>
+<!-- SCRIPTS (same as Private Room) -->
+
+
+<script defer="True" src="app.js"></script></body>
+</html>

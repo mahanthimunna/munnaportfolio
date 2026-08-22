@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Echos of Lie – Mahanthi Kannapalli</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- Icons -->
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+<!-- Main styles -->
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="project-page" style="--project-bg: url('images/echos-of-lie.png');">
+<!-- ================== LOADER ================== -->
+<div id="loader">
+<div class="star-core"></div>
+<div class="star-wave wave-1"></div>
+<div class="star-wave wave-2"></div>
+<div class="star-particles">
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span>
+</div>
+</div>
+<!-- NAVBAR -->
+<nav aria-label="Primary" class="navbar">
+<a class="logo" href="index.html">MAHANTHI KANNAPALLI</a>
+<!-- Mobile toggle (only shows on small screens) -->
+<button aria-expanded="false" aria-label="Open menu" class="nav-toggle" type="button">
+<span aria-hidden="true" class="nav-toggle-icon">
+<span></span><span></span><span></span>
+</span>
+</button>
+<ul class="nav-links">
+<li>
+<a href="index.html#about">
+<i class="bx bx-user"></i>
+<span>About</span>
+</a>
+</li>
+<li>
+<a href="index.html#projects">
+<i class="bx bx-briefcase-alt-2"></i>
+<span>Projects</span>
+</a>
+</li>
+<li>
+<a href="index.html#systems">
+<i class="bx bx-network-chart"></i>
+<span>Systems</span>
+</a>
+</li>
+<li>
+<a href="index.html#contact">
+<i class="bx bx-envelope"></i>
+<span>Contact</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Mobile overlay (click to close) -->
+<div class="nav-overlay" hidden=""></div>
+<!-- ================== GLASS WRAPPER (ALL CONTENT) ================== -->
+<div class="project-glass">
+<!-- ================== HERO (GAME TITLE + TAGS) ================== -->
+<header class="project-hero">
+<div class="project-hero-overlay">
+<h1>Echos of Lie</h1>
+<p>First-Person Horror Game – Unreal Engine 5</p>
+<div class="project-hero-tags">
+<span>Unreal 5</span>
+<span>Blueprints</span>
+<span>Horror</span>
+</div>
+</div>
+</header>
+<!-- ================== MAIN CONTENT ================== -->
+<main class="project-content">
+<!-- 🎥 GAMEPLAY VIDEO SECTION -->
+<section class="project-video-section">
+<h2 class="section-title">GAMEPLAY VIDEO</h2>
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" src="https://www.youtube.com/embed/IXkhcE3dNX0?si=AmenC_4S_tS9IC3n" title="Echos of Lie – Gameplay"></iframe>
+</section>
+<!-- 🔽 DROPDOWN TABS / ACCORDION SECTION -->
+<section class="project-accordion-section">
+<h2 class="section-title">SYSTEMS &amp; RESPONSIBILITIES</h2>
+<div class="accordion">
+<!-- ITEM 1 -->
+<div class="accordion-item open">
+<button class="accordion-header">
+<div class="accordion-left">
+<i class="bx bx-transfer-alt"></i>
+<span class="accordion-title">
+                                LEVEL SWITCHING
+                            </span>
+</div>
+<span class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                            Sanity amount is checked every second,
+                            based on the player Sanity level, Levels
+                            will be streamed Dynamically during Gameplay.
+                        </p>
+<!-- Example image (optional) -->
+<img alt="FSM Blueprint" class="accordion-image" src="images/LevelSwitch_00.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/LevelSwitch_01.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/LevelSwitch_02.png"/>
+</div>
+</div>
+<!-- ITEM 2 -->
+<div class="accordion-item">
+<button class="accordion-header">
+<div class="accordion-left">
+<i class="bx bxs-brain"></i>
+<span class="accordion-title">
+                                SANITY EFFECT
+                            </span>
+</div>
+<span class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                            Increase in Sanity will cause player to feel hallucinating
+                            with slowing down all the player actions.
+                        </p>
+<p>
+                            To show screen effects I’ve changed the post-process
+                            settings of FPS camera in First Person Blueprint for
+                            few seconds and made it back to normal.
+                        </p>
+<img alt="FSM Blueprint" class="accordion-image" src="images/SanityEffect_00.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/SanityEffect_01.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/SanityEffect_02.png"/>
+</div>
+</div>
+<!-- ITEM 3 -->
+<div class="accordion-item">
+<button class="accordion-header">
+<div class="accordion-left">
+<i class="bx bx-headphone"></i>
+<span class="accordion-title">
+                                LISTEN MODE
+                            </span>
+</div>
+<span class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                            Enemies can be seen through walls
+                        </p>
+<p>
+                            Created a Post-Process Material and added in Material
+                            Asset for Post-Process Volume, changed the value with
+                            RMB clicked during gameplay.
+                        </p>
+<p>
+                            This material when activated changed the whole into
+                            the b/w effect and shows the actors that has Stencil
+                            Value more than 1 in red colored even through the walls.
+                        </p>
+<p>
+                            I only want to see enemies through the walls,
+                            so I changed the custom Stencil Depth value of
+                            Enemy actors to 2.
+                        </p>
+<img alt="FSM Blueprint" class="accordion-image" src="images/ListenMode_00.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/ListenMode_01.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/ListenMode_02.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/ListenMode_03.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/ListenMode_04.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/ListenMode_05.png"/>
+</div>
+</div>
+<!-- ITEM 4 -->
+<div class="accordion-item">
+<button class="accordion-header">
+<div class="accordion-left">
+<i class="bx bx-low-vision"></i>
+<span class="accordion-title">
+                                CLOAK MODE
+                            </span>
+</div>
+<span class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                            Player can be able to hide in the locker,
+                            will make enemy to forget about the player
+                            and behaves normal until sees again.
+                        </p>
+<img alt="FSM Blueprint" class="accordion-image" src="images/CloakMode_00.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/CloakMode_01.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/CloakMode_02.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/CloakMode_03.png"/>
+</div>
+</div>
+<!-- ITEM 5 -->
+<div class="accordion-item">
+<button class="accordion-header">
+<div class="accordion-left">
+<i class="bx bx-target-lock"></i>
+<span class="accordion-title">
+                                LOCK TARGET AND ATTACK MECHANICS
+                            </span>
+</div>
+<span class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                            Used an Actor Component Blueprint to write down
+                            Target Lock system, attack mechanics including
+                            Combo attacks where player can be able to lock the
+                            camera to the specific enemy the player targeting
+                            to and attack.
+                        </p>
+<img alt="FSM Blueprint" class="accordion-image" src="images/LockAndAttack_00.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/LockAndAttack_01.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/LockAndAttack_02.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/LockAndAttack_03.png"/>
+</div>
+</div>
+<!-- ITEM 6 -->
+<div class="accordion-item">
+<button class="accordion-header">
+<div class="accordion-left">
+<i class="bx bx-walk"></i>
+<span class="accordion-title">
+                                DYNAMIC FOOTSTEP SOUND
+                            </span>
+</div>
+<span class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                            Used an Anim Notifier Blueprint to play sound
+                            at each step and created physics materials for the
+                            specific type of the floor to adjust sound dynamically.
+                        </p>
+<img alt="FSM Blueprint" class="accordion-image" src="images/DFootSound_00.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/DFootSound_01.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/DFootSound_02.png"/>
+</div>
+</div>
+<!-- ITEM 7 -->
+<div class="accordion-item">
+<button class="accordion-header">
+<div class="accordion-left">
+<i class="bx bx-time-five"></i>
+<span class="accordion-title">
+                                QUICK TIME EVENT (QTE) SYSTEM SETUP
+                            </span>
+</div>
+<span class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                            I designed the Quick Time Event (QTE) system using a
+                            combination of structures, enums, and macros for better
+                            organization and modularity.
+                        </p>
+<p>
+                            I created an ENUM_EventState to define different
+                            event states such as Waiting, Success, TimeUp, and
+                            IncorrectKey. Then, I built multiple structures like
+                            S_EventData (for key input, screen position, and time
+                            tracking), S_CameraTransition (for smooth camera changes
+                            during QTEs), and S_EventWidget (for UI anchor, alignment,
+                            and offset details).
+                        </p>
+<p>
+                            All these elements connect through the StartQuickTimeEvent
+                            Macro, which manages event flow—starting from player input
+                            detection, triggering UI feedback, checking success or
+                            failure conditions, and finally transitioning cameras
+                            smoothly based on results.
+                        </p>
+<p>
+                            This setup allows each QTE to have its own customizable
+                            parameters like duration, screen position, and camera
+                            blend time while keeping the system reusable and easy
+                            to update.
+                        </p>
+<img alt="FSM Blueprint" class="accordion-image" src="images/QTE_00.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/QTE_01.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/QTE_02.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/QTE_03.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/QTE_04.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/QTE_05.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/QTE_06.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/QTE_07.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/QTE_08.png"/>
+</div>
+</div>
+<!-- ITEM 8 -->
+<div class="accordion-item">
+<button class="accordion-header">
+<div class="accordion-left">
+<i class="bx bx-bell"></i>
+<span class="accordion-title">
+                                ANIMATED POP-UP NOTIFICATION
+                            </span>
+</div>
+<span class="accordion-toggle-icon">+</span>
+</button>
+<div class="accordion-content">
+<p>
+                            Created animated pop-up text for objectives,
+                            controls, and player instructions during gameplay.
+                            The text smoothly appears from the top-right corner
+                            of the screen with a sound effect.
+                        </p>
+<img alt="FSM Blueprint" class="accordion-image" src="images/AnimNot_00.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/AnimNot_01.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/AnimNot_02.png"/>
+<img alt="FSM Blueprint" class="accordion-image" src="images/AnimNot_03.png"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Back to main page -->
+<a aria-label="RETURN TO THE GAME VAULT" class="back-link backfx" href="index.html#projects">
+<span aria-hidden="true" class="backfx-arrow">←</span>
+<span class="backfx-text" data-text="RETURN TO THE GAME VAULT">RETURN TO THE GAME VAULT</span>
+<span aria-hidden="true" class="backfx-caret"></span>
+</a>
+</main></div> <!-- /project-glass -->
+<!-- ================== SCRIPTS ================== -->
+
+
+<script defer="True" src="app.js"></script></body>
+</html>
